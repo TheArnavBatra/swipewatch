@@ -444,7 +444,7 @@ export default function App() {
           services={aiServices} ind={aiInd} onServices={setAiServices} onInd={setAiInd} gems={aiGems} onGems={setAiGems} />
       )}
       {(screen === 'setup' || screen === 'ai') && (
-        <nav className="tabs" aria-label="Main">
+        <nav className="navbar" aria-label="Main">
           <button type="button" aria-current={screen === 'setup' ? 'page' : undefined} onClick={() => setScreen('setup')}>
             <Icon name="home" size={18} /><span>Home</span>
           </button>
